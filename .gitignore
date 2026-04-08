@@ -1,0 +1,26 @@
+# Miscellaneous
+bin/
+obj/
+*.vs/
+
+# Python virtual environment
+venv/
+env/
+.venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Visual Studio Ignores
+*.pyproj
+*.pyproj.user
+*.sln
+.vs/
+
+# BaitAI LLM Model Virtual Python Environment
+BaitLLM/
